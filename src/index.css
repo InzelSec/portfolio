@@ -1,0 +1,175 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* InzelSec Design System - Cybersecurity Portfolio
+   Colors inspired by the logo: muted blues with cyan accent
+   All colors in HSL format */
+
+@layer base {
+  :root {
+    /* Light theme - muted gray backgrounds, comfortable contrast */
+    --background: 220 12% 88%;
+    --foreground: 220 30% 8%;
+
+    --card: 220 12% 94%;
+    --card-foreground: 220 30% 8%;
+
+    --popover: 220 12% 94%;
+    --popover-foreground: 220 30% 8%;
+
+    /* Primary: muted blue from logo */
+    --primary: 200 70% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 12% 88%;
+    --secondary-foreground: 220 25% 12%;
+
+    --muted: 220 12% 86%;
+    --muted-foreground: 220 15% 32%;
+
+    /* Accent: cyan from logo */
+    --accent: 185 65% 50%;
+    --accent-foreground: 220 25% 10%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 15% 88%;
+    --input: 220 15% 88%;
+    --ring: 200 70% 45%;
+
+    --radius: 0.625rem;
+
+    /* Sidebar */
+    --sidebar-background: 220 20% 97%;
+    --sidebar-foreground: 220 25% 10%;
+    --sidebar-primary: 200 70% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 15% 92%;
+    --sidebar-accent-foreground: 220 25% 10%;
+    --sidebar-border: 220 15% 88%;
+    --sidebar-ring: 200 70% 45%;
+  }
+
+  .dark {
+    /* Dark theme - midnight blue/dark navy, soft contrast */
+    --background: 222 35% 8%;
+    --foreground: 210 25% 92%;
+
+    --card: 222 30% 12%;
+    --card-foreground: 210 25% 92%;
+
+    --popover: 222 30% 12%;
+    --popover-foreground: 210 25% 92%;
+
+    /* Primary: muted blue */
+    --primary: 200 70% 55%;
+    --primary-foreground: 222 35% 8%;
+
+    --secondary: 222 25% 18%;
+    --secondary-foreground: 210 25% 90%;
+
+    --muted: 222 25% 16%;
+    --muted-foreground: 215 15% 55%;
+
+    /* Accent: cyan from logo */
+    --accent: 185 65% 55%;
+    --accent-foreground: 222 35% 8%;
+
+    --destructive: 0 62% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 222 25% 18%;
+    --input: 222 25% 18%;
+    --ring: 200 70% 55%;
+
+    /* Sidebar */
+    --sidebar-background: 222 35% 8%;
+    --sidebar-foreground: 210 25% 92%;
+    --sidebar-primary: 200 70% 55%;
+    --sidebar-primary-foreground: 222 35% 8%;
+    --sidebar-accent: 222 25% 18%;
+    --sidebar-accent-foreground: 210 25% 92%;
+    --sidebar-border: 222 25% 18%;
+    --sidebar-ring: 200 70% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .container-custom {
+    @apply max-w-5xl mx-auto px-6;
+  }
+
+  /* Hero backdrop: quiet tech grid + soft glow, grounded in the subject.
+     Lines/glow use the primary token so it stays on-brand and legible in
+     both themes. */
+  .hero-backdrop {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+  }
+  .hero-backdrop::before {
+    content: "";
+    position: absolute;
+    inset: -2px;
+    background-image:
+      linear-gradient(to right, hsl(var(--primary) / 0.07) 1px, transparent 1px),
+      linear-gradient(to bottom, hsl(var(--primary) / 0.07) 1px, transparent 1px);
+    background-size: 44px 44px;
+    -webkit-mask-image: radial-gradient(ellipse 62% 55% at 50% 40%, black 0%, transparent 72%);
+    mask-image: radial-gradient(ellipse 62% 55% at 50% 40%, black 0%, transparent 72%);
+  }
+  .hero-backdrop::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 36%;
+    width: min(560px, 90vw);
+    height: min(560px, 90vw);
+    transform: translate(-50%, -50%);
+    background: radial-gradient(circle, hsl(var(--primary) / 0.16), transparent 62%);
+    filter: blur(16px);
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  /* Staggered page-load reveal (hero only). Hidden until its delay, then
+     fades up once. */
+  .reveal {
+    opacity: 0;
+    animation: fade-in 0.6s ease-out forwards;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .animate-fade-in,
+  .animate-fade-in-up {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
