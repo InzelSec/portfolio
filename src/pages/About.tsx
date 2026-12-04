@@ -49,31 +49,31 @@ const experience = [
   {
     role: "Offensive Security Intern",
     rolePt: "Estagiário de Segurança Ofensiva",
-    org: "Samsung — SiDi",
+    org: "Samsung / SiDi",
     location: "Campinas/SP",
-    period: "Apr 2026 – Present",
-    periodPt: "Abr 2026 – Presente",
+    period: "Since Apr 2026",
+    periodPt: "Desde abr 2026",
     bullets: [
-      "Security assessments of Samsung Android applications deployed globally — static and dynamic analysis, source code review, and vulnerability identification and validation.",
+      "Security assessments of Samsung Android applications deployed globally: static and dynamic analysis, source code review, and vulnerability identification and validation.",
       "Penetration testing of Samsung web applications, assessing security weaknesses and potential exploitation paths.",
       "Structured technical security reports in English for international development teams, including South Korea.",
       "Self-directed research on Single Sign-On (SSO): OAuth 2.0, OpenID Connect, and PKCE enforcement.",
     ],
     bulletsPt: [
-      "Avaliações de segurança de aplicativos Android da Samsung usados globalmente — análise estática e dinâmica, revisão de código-fonte e identificação e validação de vulnerabilidades.",
+      "Avaliações de segurança de aplicativos Android da Samsung usados globalmente: análise estática e dinâmica, revisão de código-fonte e identificação e validação de vulnerabilidades.",
       "Testes de penetração em aplicações web da Samsung, avaliando fraquezas de segurança e possíveis caminhos de exploração.",
       "Elaboração de relatórios técnicos de segurança em inglês para times de desenvolvimento internacionais, incluindo a Coreia do Sul.",
       "Pesquisa autodirigida em Single Sign-On (SSO): OAuth 2.0, OpenID Connect e aplicação de PKCE.",
     ],
   },
   {
-    role: "Reserve Officer Candidate — NPOR",
-    rolePt: "Aspirante a Oficial da Reserva — NPOR",
+    role: "Reserve Officer Candidate (NPOR)",
+    rolePt: "Aspirante a Oficial da Reserva (NPOR)",
     org: "Brazilian Army",
     orgPt: "Exército Brasileiro",
     location: "Campinas/SP",
-    period: "Feb 2022 – Dec 2022",
-    periodPt: "Fev 2022 – Dez 2022",
+    period: "Feb 2022 to Dec 2022",
+    periodPt: "Fev 2022 a Dez 2022",
     bullets: [
       "Development of resilience, ethics, discipline, and interpersonal skills in a highly demanding physical and mental environment.",
     ],
@@ -86,18 +86,18 @@ const experience = [
 const languages = [
   { name: "English", namePt: "Inglês", level: "Advanced (C1)", levelPt: "Avançado (C1)" },
   { name: "German", namePt: "Alemão", level: "Intermediate (B1)", levelPt: "Intermediário (B1)" },
-  { name: "Spanish", namePt: "Espanhol", level: "Basic–Intermediate (A2/B1)", levelPt: "Básico–Intermediário (A2/B1)" },
+  { name: "Spanish", namePt: "Espanhol", level: "Basic to Intermediate (A2/B1)", levelPt: "Básico a Intermediário (A2/B1)" },
   { name: "Portuguese", namePt: "Português", level: "Native", levelPt: "Nativo" },
 ];
 
 const certifications = [
   {
     provider: "TCM Security",
-    certs: ["PMPA — Practical Mobile Pentest Associate (Aug 2026)"],
+    certs: ["PMPA: Practical Mobile Pentest Associate (Aug 2026)"],
   },
   {
     provider: "INE Security",
-    certs: ["eJPT — Junior Penetration Tester (Oct 2025)"],
+    certs: ["eJPT: Junior Penetration Tester (Oct 2025)"],
   },
   {
     provider: "Hack The Box",
@@ -112,7 +112,7 @@ const certifications = [
     certs: ["Jr Penetration Tester Path (Jan 2025)"],
   },
   {
-    provider: "Google — Google Cybersecurity Professional Certificate",
+    provider: "Google Cybersecurity Professional Certificate",
     certs: [
       "Foundations of Cybersecurity",
       "Play It Safe: Manage Security Risks",
